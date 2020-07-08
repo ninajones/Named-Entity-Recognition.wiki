@@ -1,7 +1,12 @@
 # Welcome to the Named-Entity-Recognition wiki!
 
 ## About
-Named Entity Recognition involves identifying portions of text representing labels such as geographical location, geopolitical entity, persons, etc. In this tutorial, we will use deep learning to identify various entities in Medium articles and present them in useful way.
+Named Entity Recognition involves identifying portions of text representing labels such as geographical location, geopolitical entity, persons, etc. 
+
+This repository contains the scripts you need to use deep learning to identify various entities in Medium articles and present them in useful way.
+
+## Language Used
+Python3
 
 ## Dependencies
 * jupyter=1.0.0
