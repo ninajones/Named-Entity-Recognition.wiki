@@ -8,5 +8,6 @@ Named Entity Recognition involves identifying portions of text representing labe
 
 ## How to Use
 ### Option #1:
-
+Run Train_NER_Model.ipynb
 ### Option #2:
+Run Train_NER_Model.ipynb in Jupyter Notebook. Create a new project in an IDE such as PyCharm. Save main.py, _, _, and the model weights output in the same project directory. Run main.py.
