@@ -8,6 +8,6 @@ Named Entity Recognition involves identifying portions of text representing labe
 
 ## How to Use
 ### Option #1:
-Run Train_NER_Model.ipynb in a directory with this dataset. Save the outputs (the model weights and generated tags) in the same directory as Train_NER_Model.ipynb. Then run NER.ipynb in the same directory.
+Run Train_NER_Model.ipynb in a directory with [this dataset](https://www.kaggle.com/abhinavwalia95/entity-annotated-corpus#ner_dataset.csv). Save the outputs (the model weights and generated tags) in the same directory as Train_NER_Model.ipynb. Then run NER.ipynb in the same directory.
 ### Option #2:
-Run Train_NER_Model.ipynb in Jupyter Notebook. Create a new project in an IDE such as PyCharm. Save main.py, clean.py, entity_recognition.py, and the model weights output in the same project directory. Run main.py.
+Run Train_NER_Model.ipynb in Jupyter Notebook. Create a new project in an IDE such as PyCharm. Save [this dataset](https://www.kaggle.com/hsankesara/medium-articles#articles.csv), main.py, clean.py, entity_recognition.py, and the outputs from Train_NER_Model.ipynb in the same project directory. Run main.py.
